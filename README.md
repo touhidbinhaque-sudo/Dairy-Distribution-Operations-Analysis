@@ -32,9 +32,6 @@ An Excel-based portfolio project analyzing dairy distribution and sales operatio
 4. Retail Visits
 5. Supply Reconciliation
 
-## Data Disclaimer
-This is an illustrative portfolio project. The dataset should not be interpreted as verified company operational records.
-
 ## Author
 Touhid Bin Haque
 
