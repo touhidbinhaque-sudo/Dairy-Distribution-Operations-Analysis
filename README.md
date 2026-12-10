@@ -1,4 +1,4 @@
-# Dairy Distribution & Sales Operations Analysis
+# Milk Vita  Distribution & Sales Operations Analysis
 
 ## Project Overview
 An Excel-based portfolio project analyzing dairy distribution and sales operations across five key areas.
